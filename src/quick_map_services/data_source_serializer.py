@@ -4,12 +4,14 @@ import os
 from urllib import parse
 
 from quick_map_services.core import utils
-
+from quick_map_service.core.logging import logger
+from quick_map_service.core.logging import logger
 from .config_reader_helper import ConfigReaderHelper
 from .custom_translator import CustomTranslator
 from .data_source_info import DataSourceInfo
 from .fixed_config_parser import FixedConfigParser
 from .supported_drivers import KNOWN_DRIVERS
+
 
 
 def parse_wms_url_parameter(url, parameters_str, ignore_layers=False):
